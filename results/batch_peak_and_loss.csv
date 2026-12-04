@@ -1,0 +1,101 @@
+batch,peak_time_h,peak_kg,final_kg,lost_after_peak_kg,group,class
+1,226.0,2315.0,2315.0,0.0,Recipe,"High (>2,000 kg)"
+2,230.0,2425.0,2425.0,0.0,Recipe,"High (>2,000 kg)"
+3,190.0,2250.0,1155.0,1095.0,Recipe,"Low (<1,500 kg)"
+4,150.0,1800.0,1132.0,668.0,Recipe,"Low (<1,500 kg)"
+5,179.0,2116.0,2116.0,0.0,Recipe,"High (>2,000 kg)"
+6,150.0,1780.0,1032.0,749.0,Recipe,"Low (<1,500 kg)"
+7,230.0,2629.0,2448.0,181.0,Recipe,"High (>2,000 kg)"
+8,230.0,2743.0,2743.0,0.0,Recipe,"High (>2,000 kg)"
+9,119.2,1185.0,413.0,772.0,Recipe,"Low (<1,500 kg)"
+10,150.0,1827.0,1147.0,681.0,Recipe,"Low (<1,500 kg)"
+11,190.0,2556.0,2539.0,17.0,Recipe,"High (>2,000 kg)"
+12,230.0,2247.0,2247.0,0.0,Recipe,"High (>2,000 kg)"
+13,210.0,2395.0,2267.0,128.0,Recipe,"High (>2,000 kg)"
+14,230.0,2232.0,2232.0,0.0,Recipe,"High (>2,000 kg)"
+15,181.0,2106.0,2106.0,0.0,Recipe,"High (>2,000 kg)"
+16,230.0,2472.0,2472.0,0.0,Recipe,"High (>2,000 kg)"
+17,188.0,2297.0,2297.0,0.0,Recipe,"High (>2,000 kg)"
+18,130.0,1428.0,728.0,700.0,Recipe,"Low (<1,500 kg)"
+19,169.0,1973.0,1498.0,475.0,Recipe,"Low (<1,500 kg)"
+20,230.0,2334.0,2334.0,0.0,Recipe,"High (>2,000 kg)"
+21,190.0,2172.0,1721.0,451.0,Recipe,
+22,230.0,2612.0,2612.0,0.0,Recipe,"High (>2,000 kg)"
+23,250.0,2652.0,2554.0,98.0,Recipe,"High (>2,000 kg)"
+24,165.2,1887.0,1207.0,681.0,Recipe,"Low (<1,500 kg)"
+25,161.0,1696.0,794.0,902.0,Recipe,"Low (<1,500 kg)"
+26,230.0,2462.0,2462.0,0.0,Recipe,"High (>2,000 kg)"
+27,210.0,2222.0,2142.0,79.0,Recipe,"High (>2,000 kg)"
+28,170.0,1974.0,1389.0,586.0,Recipe,"Low (<1,500 kg)"
+29,230.0,2574.0,2419.0,155.0,Recipe,"High (>2,000 kg)"
+30,126.4,1471.0,700.0,771.0,Recipe,"Low (<1,500 kg)"
+31,250.0,2844.0,2844.0,0.0,Operator,"High (>2,000 kg)"
+32,230.0,2849.0,2849.0,0.0,Operator,"High (>2,000 kg)"
+33,164.6,1900.0,923.0,977.0,Operator,"Low (<1,500 kg)"
+34,148.2,1819.0,1004.0,814.0,Operator,"Low (<1,500 kg)"
+35,190.0,2288.0,2212.0,76.0,Operator,"High (>2,000 kg)"
+36,150.0,1715.0,967.0,749.0,Operator,"Low (<1,500 kg)"
+37,170.0,2023.0,1551.0,473.0,Operator,
+38,204.6,2100.0,1789.0,311.0,Operator,
+39,210.0,2533.0,2259.0,274.0,Operator,"High (>2,000 kg)"
+40,161.4,1885.0,1191.0,694.0,Operator,"Low (<1,500 kg)"
+41,230.0,2356.0,2084.0,272.0,Operator,"High (>2,000 kg)"
+42,150.0,1552.0,897.0,655.0,Operator,"Low (<1,500 kg)"
+43,148.0,1663.0,882.0,781.0,Operator,"Low (<1,500 kg)"
+44,150.0,1630.0,938.0,691.0,Operator,"Low (<1,500 kg)"
+45,118.6,1131.0,396.0,735.0,Operator,"Low (<1,500 kg)"
+46,227.0,2369.0,2352.0,17.0,Operator,"High (>2,000 kg)"
+47,170.0,1949.0,1418.0,531.0,Operator,"Low (<1,500 kg)"
+48,228.6,3008.0,2997.0,11.0,Operator,"High (>2,000 kg)"
+49,170.0,1915.0,1250.0,665.0,Operator,"Low (<1,500 kg)"
+50,203.2,2399.0,2049.0,350.0,Operator,"High (>2,000 kg)"
+51,127.8,1335.0,645.0,690.0,Operator,"Low (<1,500 kg)"
+52,190.0,1978.0,1643.0,335.0,Operator,
+53,190.0,2391.0,2241.0,150.0,Operator,"High (>2,000 kg)"
+54,170.0,2004.0,1440.0,564.0,Operator,"Low (<1,500 kg)"
+55,210.0,2246.0,2130.0,116.0,Operator,"High (>2,000 kg)"
+56,190.0,2371.0,2002.0,369.0,Operator,"High (>2,000 kg)"
+57,230.0,2543.0,2369.0,174.0,Operator,"High (>2,000 kg)"
+58,190.0,2273.0,1901.0,372.0,Operator,
+59,150.0,1798.0,1258.0,541.0,Operator,"Low (<1,500 kg)"
+60,182.0,1904.0,1389.0,515.0,Operator,"Low (<1,500 kg)"
+61,230.0,2353.0,2267.0,85.0,Raman control,Raman control
+62,230.0,2486.0,2486.0,0.0,Raman control,Raman control
+63,230.0,2301.0,2301.0,0.0,Raman control,Raman control
+64,230.0,2399.0,2399.0,0.0,Raman control,Raman control
+65,230.0,2641.0,2543.0,98.0,Raman control,Raman control
+66,230.0,2111.0,2111.0,0.0,Raman control,Raman control
+67,167.0,1943.0,1943.0,0.0,Raman control,Raman control
+68,230.0,2427.0,2427.0,0.0,Raman control,Raman control
+69,225.0,2372.0,2372.0,0.0,Raman control,Raman control
+70,230.0,2178.0,2178.0,0.0,Raman control,Raman control
+71,210.0,2605.0,2433.0,172.0,Raman control,Raman control
+72,230.0,2459.0,2459.0,0.0,Raman control,Raman control
+73,230.0,2419.0,2290.0,129.0,Raman control,Raman control
+74,230.0,2520.0,2520.0,0.0,Raman control,Raman control
+75,190.0,2198.0,2049.0,150.0,Raman control,Raman control
+76,230.0,2409.0,2409.0,0.0,Raman control,Raman control
+77,205.0,2115.0,2115.0,0.0,Raman control,Raman control
+78,230.0,2100.0,2100.0,0.0,Raman control,Raman control
+79,230.0,2480.0,2318.0,162.0,Raman control,Raman control
+80,230.0,2276.0,2276.0,0.0,Raman control,Raman control
+81,210.0,2487.0,2411.0,76.0,Raman control,Raman control
+82,230.0,2344.0,2344.0,0.0,Raman control,Raman control
+83,230.0,2139.0,2065.0,74.0,Raman control,Raman control
+84,230.0,2207.0,2207.0,0.0,Raman control,Raman control
+85,190.0,2376.0,2333.0,43.0,Raman control,Raman control
+86,230.0,2423.0,2423.0,0.0,Raman control,Raman control
+87,210.0,2372.0,2328.0,44.0,Raman control,Raman control
+88,230.0,2203.0,2203.0,0.0,Raman control,Raman control
+89,230.0,2038.0,1960.0,77.0,Raman control,Raman control
+90,230.0,2390.0,2390.0,0.0,Raman control,Raman control
+91,92.0,668.0,190.0,477.0,Fault,
+92,162.6,1964.0,1254.0,711.0,Fault,
+93,210.0,2596.0,2596.0,0.0,Fault,
+94,100.0,1091.0,443.0,647.0,Fault,
+95,98.2,912.0,395.0,518.0,Fault,
+96,188.4,2087.0,1543.0,544.0,Fault,
+97,170.0,1872.0,1224.0,648.0,Fault,
+98,230.0,2495.0,2495.0,0.0,Fault,
+99,100.0,1106.0,349.0,757.0,Fault,
+100,100.0,1012.0,418.0,594.0,Fault,

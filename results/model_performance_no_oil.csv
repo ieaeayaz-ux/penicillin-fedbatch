@@ -1,0 +1,101 @@
+batch,group,set,ok,final_kg_measured,final_kg_model,final_error_pct,R2_P,RMSE_P_g_L,RMSE_X_g_L,RMSE_OUR
+1,Recipe,High recipe/operator,True,2304.0,2056.0,-10.8,0.964,1.97,1.99,0.241
+2,Recipe,High recipe/operator,True,2415.0,2121.0,-12.2,0.875,3.78,1.37,0.334
+3,Recipe,Low recipe/operator,True,1157.0,2135.0,84.5,0.676,5.11,2.6,0.503
+4,Recipe,Low recipe/operator,True,1134.0,2087.0,84.0,0.685,4.38,2.8,0.639
+5,Recipe,High recipe/operator,True,2099.0,1736.0,-17.3,0.898,3.03,1.72,0.243
+6,Recipe,Low recipe/operator,True,1034.0,2105.0,103.6,0.515,4.94,2.08,0.468
+7,Recipe,High recipe/operator,True,2521.0,2105.0,-16.5,0.798,4.82,1.26,0.281
+8,Recipe,High recipe/operator,True,2733.0,2120.0,-22.4,0.796,5.41,2.13,0.288
+9,Recipe,Low recipe/operator,True,433.0,2001.0,361.9,-4.953,11.35,4.74,0.872
+10,Recipe,Low recipe/operator,True,1149.0,2084.0,81.4,0.699,4.39,1.9,0.483
+11,Recipe,High recipe/operator,True,2527.0,1903.0,-24.7,0.808,4.91,1.46,0.256
+12,Recipe,High recipe/operator,True,2237.0,2082.0,-6.9,0.939,2.52,1.3,0.426
+13,Recipe,High recipe/operator,True,2255.0,1926.0,-14.6,0.892,3.44,1.36,0.38
+14,Recipe,High recipe/operator,True,2222.0,2105.0,-5.3,0.955,2.11,1.35,0.318
+15,Recipe,High recipe/operator,True,2092.0,1765.0,-15.6,0.9,3.01,1.89,0.282
+16,Recipe,High recipe/operator,True,2462.0,2100.0,-14.7,0.889,3.68,1.19,0.419
+17,Recipe,High recipe/operator,True,2282.0,1892.0,-17.1,0.882,3.08,1.55,0.294
+18,Recipe,Low recipe/operator,True,730.0,2057.0,181.8,-0.671,7.47,3.08,0.642
+19,Recipe,Low recipe/operator,True,1502.0,1975.0,31.6,0.915,2.45,1.23,0.388
+20,Recipe,High recipe/operator,True,2324.0,2107.0,-9.3,0.962,1.99,1.67,0.25
+21,Recipe,Other recipe/operator,True,1725.0,2077.0,20.4,0.899,3.05,2.03,0.504
+22,Recipe,High recipe/operator,True,2604.0,2126.0,-18.4,0.851,4.34,1.65,0.309
+23,Recipe,High recipe/operator,True,2547.0,2178.0,-14.5,0.828,5.14,1.34,0.321
+24,Recipe,Low recipe/operator,True,1209.0,2089.0,72.8,0.762,3.98,2.02,0.57
+25,Recipe,Low recipe/operator,True,796.0,2060.0,159.0,-0.009,7.26,4.4,0.826
+26,Recipe,High recipe/operator,True,2452.0,2116.0,-13.7,0.915,3.12,1.39,0.284
+27,Recipe,High recipe/operator,True,2202.0,2021.0,-8.2,0.979,1.32,2.64,0.479
+28,Recipe,Low recipe/operator,True,1391.0,2084.0,49.8,0.872,3.19,1.65,0.48
+29,Recipe,High recipe/operator,True,2414.0,2255.0,-6.6,0.839,5.12,1.3,0.301
+30,Recipe,Low recipe/operator,True,701.0,2060.0,193.8,-0.844,7.77,3.98,0.734
+31,Operator,High recipe/operator,True,2835.0,2600.0,-8.3,0.832,5.09,2.76,0.487
+32,Operator,High recipe/operator,True,2834.0,2738.0,-3.4,0.92,3.13,4.59,0.562
+33,Operator,Low recipe/operator,True,925.0,2296.0,148.3,0.23,6.82,6.38,0.925
+34,Operator,Low recipe/operator,True,1006.0,1574.0,56.4,0.764,3.63,1.31,0.28
+35,Operator,High recipe/operator,True,2196.0,2014.0,-8.3,0.925,2.59,2.34,0.354
+36,Operator,Low recipe/operator,True,969.0,1385.0,43.0,0.878,2.52,1.7,0.305
+37,Operator,Other recipe/operator,True,1554.0,1997.0,28.5,0.934,2.24,1.6,0.357
+38,Operator,Other recipe/operator,True,1793.0,1526.0,-14.9,0.842,3.88,1.81,0.294
+39,Operator,High recipe/operator,True,2264.0,2487.0,9.9,0.944,2.51,4.97,0.574
+40,Operator,Low recipe/operator,True,1194.0,1795.0,50.4,0.872,2.98,1.69,0.357
+41,Operator,High recipe/operator,True,2089.0,2198.0,5.2,0.974,1.7,1.63,0.339
+42,Operator,Low recipe/operator,True,899.0,1765.0,96.3,0.519,4.14,1.79,0.401
+43,Operator,Low recipe/operator,True,916.0,2448.0,167.2,-0.159,7.25,6.01,0.811
+44,Operator,Low recipe/operator,True,940.0,2055.0,118.6,0.379,5.4,2.36,0.554
+45,Operator,Low recipe/operator,True,397.0,2091.0,426.8,-5.697,10.64,7.76,0.955
+46,Operator,High recipe/operator,True,2357.0,2071.0,-12.2,0.904,3.4,1.7,0.436
+47,Operator,Low recipe/operator,True,1421.0,2144.0,50.8,0.897,2.89,2.4,0.475
+48,Operator,High recipe/operator,True,3003.0,2557.0,-14.9,0.862,4.56,2.38,0.317
+49,Operator,Low recipe/operator,True,1301.0,1974.0,51.7,0.881,2.81,2.58,0.438
+50,Operator,High recipe/operator,True,2053.0,2497.0,21.6,0.933,2.69,4.44,0.624
+51,Operator,Low recipe/operator,True,646.0,1985.0,207.1,-0.947,7.37,4.84,0.796
+52,Operator,Other recipe/operator,True,1646.0,1224.0,-25.6,0.866,3.39,2.23,0.307
+53,Operator,High recipe/operator,True,2230.0,1927.0,-13.6,0.897,3.24,2.46,0.365
+54,Operator,Low recipe/operator,True,1443.0,1781.0,23.4,0.846,3.55,2.05,0.423
+55,Operator,High recipe/operator,True,2134.0,2315.0,8.5,0.962,1.92,3.53,0.465
+56,Operator,High recipe/operator,True,2006.0,2310.0,15.2,0.94,2.59,2.8,0.45
+57,Operator,High recipe/operator,True,2359.0,1870.0,-20.7,0.8,5.15,1.65,0.273
+58,Operator,Other recipe/operator,True,1905.0,1686.0,-11.5,0.779,5.06,2.21,0.274
+59,Operator,Low recipe/operator,True,1260.0,1102.0,-12.5,0.873,2.87,1.51,0.3
+60,Operator,Low recipe/operator,True,1392.0,1716.0,23.3,0.949,1.99,1.91,0.304
+61,Raman control,Calibration,True,2261.0,2148.0,-5.0,0.927,2.59,1.25,0.242
+62,Raman control,Calibration,True,2477.0,2103.0,-15.1,0.865,4.14,1.84,0.324
+63,Raman control,Test,True,2293.0,2122.0,-7.4,0.928,2.74,1.21,0.301
+64,Raman control,Calibration,True,2389.0,2104.0,-11.9,0.916,3.05,1.46,0.406
+65,Raman control,Test,True,2617.0,2133.0,-18.5,0.845,4.4,1.55,0.296
+66,Raman control,Calibration,True,2103.0,2106.0,0.1,0.991,0.91,1.99,0.336
+67,Raman control,Calibration,True,1928.0,1740.0,-9.7,0.943,1.72,1.4,0.232
+68,Raman control,Calibration,True,2417.0,2121.0,-12.2,0.944,2.4,2.01,0.382
+69,Raman control,Calibration,True,2361.0,2095.0,-11.3,0.925,2.69,1.51,0.23
+70,Raman control,Test,True,2169.0,2104.0,-3.0,0.966,1.75,1.85,0.445
+71,Raman control,Calibration,True,2422.0,1905.0,-21.3,0.859,4.27,1.37,0.32
+72,Raman control,Calibration,True,2448.0,2106.0,-14.0,0.889,3.7,1.54,0.25
+73,Raman control,Calibration,True,2282.0,2120.0,-7.1,0.927,2.51,1.27,0.23
+74,Raman control,Calibration,True,2510.0,2093.0,-16.6,0.863,4.23,1.21,0.337
+75,Raman control,Test,True,2109.0,1846.0,-12.4,0.935,2.25,1.54,0.263
+76,Raman control,Calibration,True,2398.0,2113.0,-11.9,0.908,3.2,1.97,0.285
+77,Raman control,Calibration,True,2105.0,1925.0,-8.5,0.947,2.21,1.15,0.326
+78,Raman control,Calibration,True,2091.0,2076.0,-0.7,0.991,0.91,1.55,0.362
+79,Raman control,Calibration,True,2310.0,2007.0,-13.1,0.906,3.44,1.11,0.252
+80,Raman control,Calibration,True,2266.0,2082.0,-8.1,0.947,2.41,1.75,0.419
+81,Raman control,Calibration,True,2399.0,1966.0,-18.0,0.857,4.27,1.72,0.322
+82,Raman control,Test,True,2335.0,2107.0,-9.8,0.936,2.63,1.4,0.35
+83,Raman control,Test,True,2057.0,2085.0,1.4,0.979,1.37,1.23,0.31
+84,Raman control,Calibration,True,2198.0,2097.0,-4.6,0.968,1.8,1.39,0.287
+85,Raman control,Test,True,2320.0,1866.0,-19.6,0.86,4.0,1.62,0.299
+86,Raman control,Test,True,2412.0,2107.0,-12.6,0.912,3.17,1.43,0.341
+87,Raman control,Calibration,True,2317.0,1994.0,-13.9,0.915,3.14,2.16,0.31
+88,Raman control,Calibration,True,2192.0,2101.0,-4.2,0.972,1.64,1.38,0.262
+89,Raman control,Calibration,True,2019.0,2128.0,5.4,0.975,1.41,1.33,0.325
+90,Raman control,Test,True,2380.0,2092.0,-12.1,0.912,3.24,1.2,0.317
+91,Fault,Fault,True,191.0,1490.0,680.4,-17.733,10.69,8.3,1.1
+92,Fault,Fault,True,1256.0,2104.0,67.4,0.794,3.81,2.02,0.466
+93,Fault,Fault,True,2583.0,2029.0,-21.5,0.827,4.48,1.35,0.304
+94,Fault,Fault,True,444.0,2058.0,363.4,-6.112,10.51,5.55,0.875
+95,Fault,Fault,True,412.0,1441.0,249.8,-3.019,7.23,6.59,0.925
+96,Fault,Fault,True,1547.0,2072.0,34.0,0.921,2.71,1.63,0.52
+97,Fault,Fault,True,1226.0,1398.0,14.0,0.723,4.38,0.91,0.461
+98,Fault,Fault,True,2486.0,2091.0,-15.9,0.876,4.06,1.24,0.369
+99,Fault,Fault,True,365.0,2074.0,468.3,-8.924,12.68,5.84,1.009
+100,Fault,Fault,True,419.0,2077.0,395.8,-7.978,10.68,3.29,0.822
